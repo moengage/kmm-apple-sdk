@@ -20,7 +20,7 @@ let products: [MoEngagePackageProduct] = [
     .init(
         name: "MoEngageKMMConditionEvaluator",
         targets: [
-            .binaryTarget(name: "MoEngageKMMConditionEvaluator", url: "https://github.com/moengage/kmm-apple-sdk/releases/download/kmmce-1.0.1/MoEngageKMMConditionEvaluator.xcframework.zip", checksum: "f10293e1b5ce459de29a9440e4f39befc32a4b5f64c94db4c5b9b087039ebabc"),
+            .binaryTarget(name: "MoEngageKMMConditionEvaluator", url: "https://github.com/moengage/kmm-apple-sdk/releases/download/2.0.1/MoEngageKMMConditionEvaluator.xcframework.zip", checksum: "c7ac0c52e60ca9b8d494d99f1c44c923d80d6f5b535ade7e569213122aec659c"),
             .target(name: "MoEngageKMMConditionEvaluatorSPM")
         ]
     ),

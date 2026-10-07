@@ -4,9 +4,9 @@
   "packages": [
     {
       "name": "MoEngageKMMConditionEvaluator",
-      "version": "1.0.1",
-      "hash": "f10293e1b5ce459de29a9440e4f39befc32a4b5f64c94db4c5b9b087039ebabc",
-      "url": "https://github.com/moengage/kmm-apple-sdk/releases/download/kmmce-1.0.1/MoEngageKMMConditionEvaluator.xcframework.zip",
+      "version": "2.0.1",
+      "hash": "c7ac0c52e60ca9b8d494d99f1c44c923d80d6f5b535ade7e569213122aec659c",
+      "url": "https://github.com/moengage/kmm-apple-sdk/releases/download/2.0.1/MoEngageKMMConditionEvaluator.xcframework.zip",
       "changelog": "CHANGELOG.md",
       "tagPrefix": "kmmce-"
     }
